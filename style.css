@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+.cv {
+    width: 800px;
+    margin: 20px auto;
+    display: flex;
+    background: white;
+}
+
+/* LEFT */
+.left {
+    width: 30%;
+    background: darkblue;
+    color: white;
+    padding: 20px;
+}
+
+.left h2 {
+    border-bottom: 1px solid white;
+}
+
+.left ul {
+    padding-left: 20px;
+}
+
+.photo {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* RIGHT */
+.right {
+    width: 70%;
+    padding: 20px;
+} 
+
+.right h1 {
+    color: #2c3e50;
+}
+
+
+
+
+.bloc {
+    margin-bottom: 15px; 
+    font-style: italic;
+    font-size: 20px ;
+}
+.A{
+    font-size: 20px ;
+    font-style: italic;
+} 
